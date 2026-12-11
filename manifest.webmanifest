@@ -1,0 +1,1 @@
+{"name": "فواتير توليب ديزاين", "short_name": "Tulip", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#a52a73", "icons": [{"src": "tulip-icon.png", "sizes": "512x512", "type": "image/png"}]}
